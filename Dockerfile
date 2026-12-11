@@ -11,7 +11,7 @@ COPY web/ ./
 RUN npm run build
 
 # ---- build ----
-FROM rust:1.99.1-slim-trixie AS builder
+FROM rust:1.100.1-slim-trixie AS builder
 WORKDIR /src
 COPY . .
 # The server embeds the built UI with the `web-ui` feature.
